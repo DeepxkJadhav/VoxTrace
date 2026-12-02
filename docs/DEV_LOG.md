@@ -48,3 +48,4 @@ Automated and verified development entries.
 - `2026-11-25 09:40:07 +0530`: chore(build): optimize native wasm compilation flags
 - `2026-11-27 00:01:16 +0530`: docs(audio): update pipeline latency benchmarks
 - `2026-12-02 11:28:53 +0530`: chore(build): optimize native wasm compilation flags
+- `2026-12-02 12:18:53 +0530`: fix(stream): prevent buffer underflow on burst audio frames
