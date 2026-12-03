@@ -54,3 +54,4 @@ Automated and verified development entries.
 - `2026-12-02 15:24:53 +0530`: feat(filter): implement bandpass equalizer preset filters
 - `2026-12-04 01:40:23 +0530`: chore(build): optimize native wasm compilation flags
 - `2026-12-04 01:50:23 +0530`: refactor(dsp): vectorize windowing function convolutions
+- `2026-12-04 02:00:23 +0530`: fix(stream): prevent buffer underflow on burst audio frames
