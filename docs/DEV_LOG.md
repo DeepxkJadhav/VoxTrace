@@ -56,3 +56,4 @@ Automated and verified development entries.
 - `2026-12-04 01:50:23 +0530`: refactor(dsp): vectorize windowing function convolutions
 - `2026-12-04 02:00:23 +0530`: fix(stream): prevent buffer underflow on burst audio frames
 - `2026-12-06 02:22:46 +0530`: docs(audio): update pipeline latency benchmarks
+- `2026-12-07 23:50:23 +0530`: fix(stream): prevent buffer underflow on burst audio frames
