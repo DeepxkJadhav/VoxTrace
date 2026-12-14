@@ -61,3 +61,4 @@ Automated and verified development entries.
 - `2026-12-08 00:10:23 +0530`: refactor(core): encapsulate audio decoding session state
 - `2026-12-14 10:17:56 +0530`: feat(audio): adjust waveform normalization thresholds
 - `2026-12-14 11:08:56 +0530`: chore(build): optimize native wasm compilation flags
+- `2026-12-15 01:14:02 +0530`: feat(audio): adjust waveform normalization thresholds
